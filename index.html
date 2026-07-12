@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Everything ❤️</title>
+    <!-- Tailwind CSS for sleek styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for beautiful icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+            background: #0f0c20;
+            color: #fff;
+            overflow-x: hidden;
+        }
+        .cursive {
+            font-family: 'Dancing Script', cursive;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .heart-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f0c20;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ff4d6d;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Background Hearts -->
+    <canvas id="heartCanvas" class="heart-bg"></canvas>
+
+    <!-- Background BGM Player (Fixed Top Right) -->
+    <div class="fixed top-4 right-4 z-50 glass p-3 rounded-full flex items-center gap-3 shadow-lg">
+        <span class="text-xs font-semibold text-rose-400 animate-pulse"><i class="fas fa-music mr-1"></i> Our Song</span>
+        <button id="musicBtn" onclick="toggleMusic()" class="bg-rose-500 hover:bg-rose-600 w-10 h-10 rounded-full flex items-center justify-center transition-all shadow">
+            <i id="musicIcon" class="fas fa-play text-white"></i>
+        </button>
+        <!-- Replace the src URL with your chosen background music link (mp3 direct URL) -->
+        <audio id="bgm" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- MAIN WRAPPER FOR PAGES -->
+    <main class="relative z-10 w-full min-h-screen">
+
+        <!-- ================= PAGE 1: HERO / THE REVEAL ================= -->
+        <section id="page1" class="min-h-screen flex flex-col justify-center items-center px-4 text-center relative">
+            <div class="animate-fade-in space-y-6">
+                <div class="relative inline-block">
+                    <div class="absolute -inset-1 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 blur opacity-75 animate-pulse"></div>
+                    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW9pZ3Ntc3d5Z255am1oZHJjd3pmaW01NmN5ZnE3d3N0NmoxZ3VpciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/iCVzZwwGOFI1CQcX2w/giphy.gif" alt="Cute Gif" class="relative rounded-full w-32 h-32 object-cover bg-black">
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold tracking-wide">Hey Beautiful... ✨</h1>
+                <p class="text-lg md:text-xl text-gray-300 max-w-md mx-auto">Seven days of countdowns, hints, and waiting have all led right up to this single exact moment.</p>
+                <div class="pt-8">
+                    <a href="#page2" class="bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white font-semibold px-8 py-4 rounded-full shadow-lg transition transform hover:-translate-y-1 inline-flex items-center gap-2">
+                        Enter Your Universe <i class="fas fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 2: THE CONFESSION ================= -->
+        <section id="page2" class="min-h-screen flex flex-col justify-center items-center px-6 text-center">
+            <div class="glass max-w-3xl p-8 md:p-12 rounded-3xl space-y-6 shadow-2xl">
+                <i class="fas fa-heart text-rose-500 text-5xl animate-bounce"></i>
+                <h2 class="text-3xl md:text-5xl font-bold cursive text-rose-400">What You Mean to Me</h2>
+                <p class="text-base md:text-lg text-gray-200 leading-relaxed text-left">
+                    Before the clocks strike midnight and the world rushes in, I wanted to build a little space that belongs strictly to us. You aren't just a part of my life; you are the baseline, the melody, and the absolute highlight of every single day. Things change, places shift, but how deeply I love you has remained completely unshakable. 
+                </p>
+                <p class="text-base md:text-lg text-gray-200 leading-relaxed text-left">
+                    No matter where we stand or how quiet things might get sometimes, my heart stays exactly where it found its home: right next to yours.
+                </p>
+                <div class="pt-4">
+                    <a href="#page3" class="text-rose-400 hover:text-rose-300 font-medium inline-flex items-center gap-2 transition">
+                        Next Page of Memories <i class="fas fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 3: OUR MEMORIES GALLERY ================= -->
+        <section id="page3" class="min-h-screen flex flex-col justify-center items-center px-4 py-16">
+            <h2 class="text-4xl font-bold text-center mb-2">Our Frames of Time</h2>
+            <p class="text-gray-400 text-center mb-10 max-w-md">Replace these placeholder images with the absolute best photos of you two!</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl w-full">
+                <!-- Photo Card 1 -->
+                <div class="glass rounded-2xl overflow-hidden shadow-xl transform hover:scale-105 transition duration-300">
+                    <div class="h-64 bg-gray-800 relative">
+                        <!-- REPLACE IMAGE URL BELOW -->
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=500" alt="Us 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="font-semibold text-rose-400">That Unforgettable Day</p>
+                    </div>
+                </div>
+                <!-- Photo Card 2 -->
+                <div class="glass rounded-2xl overflow-hidden shadow-xl transform hover:scale-105 transition duration-300">
+                    <div class="h-64 bg-gray-800 relative">
+                        <!-- REPLACE IMAGE URL BELOW -->
+                        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=500" alt="Us 2" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="font-semibold text-rose-400">Your Softest Smile</p>
+                    </div>
+                </div>
+                <!-- Photo Card 3 -->
+                <div class="glass rounded-2xl overflow-hidden shadow-xl transform hover:scale-105 transition duration-300">
+                    <div class="h-64 bg-gray-800 relative">
+                        <!-- REPLACE IMAGE URL BELOW -->
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500" alt="Us 3" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-4 text-center">
+                        <p class="font-semibold text-rose-400">Forever To Go</p>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#page4" class="mt-12 bg-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-full flex items-center gap-2 transition">
+                Keep Scrolling <i class="fas fa-arrow-down"></i>
+            </a>
+        </section>
+
+        <!-- ================= PAGE 4: THE INTERACTIVE PROMISE TIMELINE ================= -->
+        <section id="page4" class="min-h-screen flex flex-col justify-center items-center px-4 py-16">
+            <h2 class="text-4xl font-bold text-center mb-12 cursive text-pink-400">Promises I Live By</h2>
+            
+            <div class="relative border-l border-rose-500/40 max-w-2xl w-full ml-4 space-y-12">
+                <!-- Timeline Item 1 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-rose-500 shadow-[0_0_10px_#ff4d6d]"></div>
+                    <h3 class="text-xl font-semibold text-rose-300">Always Listening</h3>
+                    <p class="text-gray-300 mt-1">Through every story, every bad mood, and every quiet moment when words aren't enough—I am right here listening.</p>
+                </div>
+                <!-- Timeline Item 2 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-pink-500 shadow-[0_0_10px_#ff758f]"></div>
+                    <h3 class="text-xl font-semibold text-pink-300">Unconditional Support</h3>
+                    <p class="text-gray-300 mt-1">No matter what path you aim for or dreams you choose to chase, consider me your permanent anchor and biggest cheerleader.</p>
+                </div>
+                <!-- Timeline Item 3 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-purple-500 shadow-[0_0_10px_#c77dff]"></div>
+                    <h3 class="text-xl font-semibold text-purple-300">The Same Heart</h3>
+                    <p class="text-gray-300 mt-1">Even when routines attempt to get mundane or seasons change, how completely I cherish you will never waver.</p>
+                </div>
+            </div>
+
+            <a href="#page5" class="mt-12 text-sm uppercase tracking-widest text-gray-400 hover:text-white transition flex items-center gap-2">
+                Click for the real magic <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- ================= PAGE 5: DYNAMIC TYPEWRITER LETTER ================= -->
+        <section id="page5" class="min-h-screen flex flex-col justify-center items-center px-6">
+            <div class="glass max-w-2xl w-full p-8 rounded-2xl min-h-[300px] flex flex-col justify-between shadow-2xl relative border border-rose-500/20">
+                <div class="absolute top-4 left-4 text-xs text-rose-400/60 uppercase font-mono">System: Devoted_Heart.js</div>
+                <div class="pt-6">
+                    <!-- Typing target area -->
+                    <p id="typewriter" class="text-lg text-rose-100 font-mono leading-relaxed min-h-[150px]"></p>
+                </div>
+                <div class="text-right mt-6">
+                    <button onclick="startTyping()" class="bg-rose-500/20 hover:bg-rose-500/40 border border-rose-500/50 text-rose-300 text-sm px-4 py-2 rounded-lg font-mono transition">
+                        <i class="fas fa-redo-alt mr-1"></i> Read Message Again
+                    </button>
+                </div>
+            </div>
+            <a href="#page6" class="mt-12 bg-gradient-to-r from-pink-500 to-purple-600 px-6 py-3 rounded-full text-white shadow hover:opacity-90 transition">
+                Almost There... Next <i class="fas fa-arrow-down"></i>
+            </a>
+        </section>
+
+        <!-- ================= PAGE 6: THE GRAND GRAND FINALE BANNER ================= -->
+        <section id="page6" class="min-h-screen flex flex-col justify-center items-center px-4 text-center bg-gradient-to-b from-transparent to-[#050212] relative overflow-hidden">
+            <!-- Ultimate Big Celebration Trigger Container -->
+            <div id="celebrationBox" class="space-y-6 z-20 max-w-2xl">
+                <div class="inline-block p-4 rounded-full bg-rose-500/10 border border-rose-500/30 animate-pulse mb-4">
+                    <i class="fas fa-gift text-rose-400 text-6xl"></i>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-semibold tracking-tight">The Moment Has Arrived</h2>
+                <p class="text-gray-300">We navigated all the way to July 15. The countdown ends here. Click below to launch your celebration universe.</p>
+                
+                <button onclick="triggerGrandFinale()" class="bg-gradient-to-r from-rose-500 via-pink-500 to-purple-600 hover:from-rose-600 hover:to-purple-700 text-white font-bold text-xl px-12 py-6 rounded-full shadow-[0_0_30px_rgba(255,77,109,0.5)] transform hover:scale-110 transition duration-300 tracking-wider uppercase cursor-pointer">
+                    ✨ HAPPY BIRTHDAY! ✨
+                </button>
+            </div>
+
+            <!-- Full Screen Explosive Overlay Container for Finale -->
+            <div id="finaleOverlay" class="hidden fixed inset-0 bg-black/95 z-50 flex flex-col justify-center items-center p-4 transition-all duration-700">
+                <canvas id="fireworksCanvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+                
+                <div class="text-center space-y-6 z-10 max-w-3xl animate-fade-in px-4">
+                    <h1 class="text-6xl md:text-9xl font-extrabold tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-yellow-300 via-rose-400 to-pink-500 drop-shadow-lg cursive">
+                        Happy Birthday, Cutie!
+                    </h1>
+                    <p class="text-xl md:text-3xl font-light text-white tracking-widest uppercase">My Absolute Favorite Human ❤️</p>
+                    
+                    <div class="my-8 max-w-md mx-auto rounded-2xl overflow-hidden shadow-2xl border border-white/20">
+                        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3N5bHd0ZjNxdDZ0eWNndzZ2c2U5dW4xbWV0amNxcnU3Z2F1bTBkayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/L1VXD3bEo3Uelzk6me/giphy.gif" alt="Party Celebration" class="w-full">
+                    </div>
+                    
+                    <p class="text-gray-300 max-w-xl mx-auto italic text-base md:text-lg">
+                        "May this year ahead bring you every bit of happiness, comfort, and brilliance you effortlessly give away to the world around you. I love you to the moon and back."
+                    </p>
+                    
+                    <button onclick="closeFinale()" class="mt-8 text-xs font-mono tracking-widest text-gray-500 hover:text-white uppercase transition border border-white/10 px-4 py-2 rounded hover:bg-white/5">
+                        <i class="fas fa-times mr-1"></i> Close Celebration View
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= JAVASCRIPT LOGIC ENGINE ================= -->
+    <script>
+        // --- 1. Audio Background Music Controller ---
+        const bgm = document.getElementById('bgm');
+        const musicIcon = document.getElementById('musicIcon');
+        
+        function toggleMusic() {
+            if (bgm.paused) {
+                bgm.play().catch(e => console.log("Audio play initiated after gesture standard protocol."));
+                musicIcon.classList.remove('fa-play');
+                musicIcon.classList.add('fa-pause');
+            } else {
+                bgm.pause();
+                musicIcon.classList.remove('fa-pause');
+                musicIcon.classList.add('fa-play');
+            }
+        }
+
+        // --- 2. Floating Canvas Hearts ---
+        const canvas = document.getElementById('heartCanvas');
+        const ctx = canvas.getContext('2d');
+        let heartsArray = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Heart {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = canvas.height + Math.random() * 100;
+                this.size = Math.random() * 12 + 6;
+                this.speed = Math.random() * 1.5 + 0.5;
+                this.opacity = Math.random() * 0.5 + 0.2;
+            }
+            draw() {
+                ctx.save();
+                ctx.globalAlpha = this.opacity;
+                ctx.fillStyle = '#ff4d6d';
+                ctx.beginPath();
+                ctx.moveTo(this.x, this.y);
+                // Standard Bezier curve shapes for high performance canvas hearts
+                ctx.bezierCurveTo(this.x - this.size/2, this.y - this.size/2, this.x - this.size, this.y + this.size/3, this.x, this.y + this.size);
+                ctx.bezierCurveTo(this.x + this.size, this.y + this.size/3, this.x + this.size/2, this.y - this.size/2, this.x, this.y);
+                ctx.fill();
+                ctx.restore();
+            }
+            update() {
+                this.y -= this.speed;
+                if (this.y < -20) {
+                    this.y = canvas.height + 20;
+                    this.x = Math.random() * canvas.width;
+                }
+            }
+        }
+
+        function initHearts() {
+            heartsArray = [];
+            for (let i = 0; i < 40; i++) {
+                heartsArray.push(new Heart());
+            }
+        }
+        initHearts();
+
+        function animateHearts() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < heartsArray.length; i++) {
+                heartsArray[i].update();
+                heartsArray[i].draw();
+            }
+            requestAnimationFrame(animateHearts);
+        }
+        animateHearts();
+
+        // --- 3. Dynamic Typewriter Letter Setup ---
+        const messageText = "From day one until right now, my feelings haven't shifted an inch. Building this code was my quiet way of proving that you're worth every single line, every creative spark, and every second of planning. Thank you for simply being you. Happy Birthday, my absolute favorite human.";
+        let index = 0;
+        let isTyping = false;
+
+        function startTyping() {
+            document.getElementById('typewriter').innerHTML = "";
+            index = 0;
+            if(!isTyping) {
+                typeEffect();
+            }
+        }
+
+        function typeEffect() {
+            if (index < messageText.length) {
+                isTyping = true;
+                document.getElementById('typewriter').innerHTML += messageText.charAt(index);
+                index++;
+                setTimeout(typeEffect, 45);
+            } else {
+                isTyping = false;
+            }
+        }
+
+        // Initialize typewriter once user arrives near the viewport section natively
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting && index === 0) {
+                    startTyping();
+                }
+            });
+        }, { threshold: 0.5 });
+        observer.observe(document.getElementById('page5'));
+
+        // --- 4. Grand Finale Canvas Fireworks Logic ---
+        const fwCanvas = document.getElementById('fireworksCanvas');
+        const fwCtx = fwCanvas.getContext('2d');
+        let particles = [];
+
+        function resizeFwCanvas() {
+            fwCanvas.width = window.innerWidth;
+            fwCanvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeFwCanvas);
+
+        function triggerGrandFinale() {
+            resizeFwCanvas();
+            document.getElementById('finaleOverlay').classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Lock scrolling
+            
+            // Auto start music on celebration launch if it hasn't been started
+            if (bgm.paused) { toggleMusic(); }
+            
+            // Loop continuous fireworks explosions
+            fireworksInterval = setInterval(createExplosion, 800);
+            animateFireworks();
+        }
+
+        function closeFinale() {
+            document.getElementById('finaleOverlay').classList.add('hidden');
+            document.body.style.overflow = 'auto'; // Unlock scrolling
+            clearInterval(fireworksInterval);
+        }
+
+        function createExplosion() {
+            const x = Math.random() * fwCanvas.width;
+            const y = Math.random() * (fwCanvas.height * 0.6);
+            const colors = ['#ff4d6d', '#ff758f', '#ff8fa3', '#c77dff', '#e0aaff', '#ffd166', '#06d6a0'];
+            const chosenColor = colors[Math.floor(Math.random() * colors.length)];
+            
+            for (let i = 0; i < 60; i++) {
+                particles.push({
+                    x: x,
+                    y: y,
+                    angle: Math.random() * Math.PI * 2,
+                    speed: Math.random() * 5 + 2,
+                    friction: 0.95,
+                    gravity: 0.08,
+                    color: chosenColor,
+                    alpha: 1,
+                    decay: Math.random() * 0.015 + 0.01
+                });
+            }
+        }
+
+        function animateFireworks() {
+            if (document.getElementById('finaleOverlay').classList.contains('hidden')) return;
+            
+            fwCtx.fillStyle = 'rgba(0, 0, 0, 0.2)';
+            fwCtx.fillRect(0, 0, fwCanvas.width, fwCanvas.height);
+            
+            for (let i = 0; i < particles.length; i++) {
+                let p = particles[i];
+                p.speed *= p.friction;
+                p.x += Math.cos(p.angle) * p.speed;
+                p.y += Math.sin(p.angle) * p.speed + p.gravity;
+                p.alpha -= p.decay;
+                
+                fwCtx.save();
+                fwCtx.globalAlpha = p.alpha;
+                fwCtx.fillStyle = p.color;
+                fwCtx.beginPath();
+                fwCtx.arc(p.x, p.y, 3, 0, Math.PI * 2);
+                fwCtx.fill();
+                fwCtx.restore();
+                
+                if (p.alpha <= 0) {
+                    particles.splice(i, 1);
+                    i--;
+                }
+            }
+            requestAnimationFrame(animateFireworks);
+        }
+    </script>
+</body>
+</html>
